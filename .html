@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad - Formulario</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5; /* Color de fondo suave */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        #miFormulario {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px; /* Bordes redondeados */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Sombra elegante */
+            display: flex;
+            flex-direction: column;
+            width: 320px;
+            gap: 15px; /* Espacio entre las cajas */
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 0;
+            color: #333;
+        }
+
+        input, textarea {
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 15px;
+            width: 100%;
+            box-sizing: border-box; /* Evita que se salgan del borde */
+            transition: border-color 0.3s;
+        }
+
+        input:focus, textarea:focus {
+            border-color: #007bff; /* Borde azul al escribir */
+            outline: none;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        button {
+            padding: 12px;
+            background-color: #007bff; /* Botón azul */
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #0056b3; /* Azul más oscuro al pasar el mouse */
+        }
+
+        button:disabled {
+            background-color: #cccccc; /* Botón gris cuando está cargando */
+            cursor: not-allowed;
+        }
+
+        #resultadoEnvio, #errorNombre {
+            text-align: center;
+            font-weight: bold;
+            font-size: 14px;
+            min-height: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <form id="miFormulario">
+        <h2>Contacto</h2>
+        
+        <input type="text" id="nombre" placeholder="Nombre">
+        <input type="email" id="email" placeholder="Correo electrónico">
+        <textarea id="mensaje" placeholder="Tu mensaje"></textarea>
+        
+        <button type="submit" id="btnEnviar">Enviar</button>
+        
+        <div id="errorNombre" style="color: red;"></div>
+        <div id="resultadoEnvio"></div>
+    </form>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
